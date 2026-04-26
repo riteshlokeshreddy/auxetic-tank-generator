@@ -1,0 +1,30 @@
+# Python byte-code and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# CAD / mesh exports
+*.step
+*.stl
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# IDE / editor metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS artefacts
+.DS_Store
+Thumbs.db
